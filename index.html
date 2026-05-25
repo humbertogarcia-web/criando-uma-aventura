@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200..1000&display=swap" rel="stylesheet">
+    <title>Fuga no Velho Oeste</title>
+</head>
+<body>
+<main>
+
+<!-- INÍCIO -->
+<div class="passo ativo" id="passo-0">
+    <img src="acampamento.png" alt="">
+    <p>
+        O acampamento da gangue Van der Linde está cercado por caçadores de recompensa.
+        Dutch desapareceu e Arthur Morgan precisa decidir rapidamente o que fazer antes que seja tarde.
+    </p>
+
+    <button class="btn-proximo" data-proximo="1">Fugir do acampamento</button>
+    <button class="btn-proximo" data-proximo="2">Ajudar a gangue</button>
+</div>
+
+<!-- FUGA -->
+<div class="passo" id="passo-1">
+    <p>
+        <img src="floresta-rdr2.jpg" alt="fuga pela floresta">
+        Você tenta escapar pela floresta, mas homens da Pinkerton aparecem no caminho.
+        No meio da confusão, duas vozes chamam sua atenção:
+        John Marston: “Precisamos proteger a família!”
+        Micah Bell: “Esqueça eles. Salve a própria pele.”
+    </p>
+
+    <button class="btn-proximo" data-proximo="3">Seguir John Marston</button>
+    <button class="btn-proximo" data-proximo="4">Seguir Micah Bell</button>
+</div>
+
+<!-- AJUDA -->
+<div class="passo" id="passo-2">
+    <img src="gangue-rdr2.jpg" alt="">
+    <p>
+        Você decide ajudar a gangue.
+        Arthur entrega um rifle e diz:
+        “Escolha direito... isso pode decidir nosso futuro.”
+    </p>
+
+    <button class="btn-proximo" data-proximo="5">Defender o acampamento com Arthur</button>
+    <button class="btn-proximo" data-proximo="6">Ir atrás de Dutch</button>
+</div>
+
+<!-- JOHN -->
+<div class="passo" id="passo-3">
+    <p>
+        John te guia por trilhas escondidas nas montanhas.
+        Ele acredita que ainda existe esperança para a gangue.
+        Vocês chegam em uma bifurcação:
+    </p>
+
+    <button class="btn-proximo" data-proximo="7">Ir até a estação de trem</button>
+    <button class="btn-proximo" data-proximo="8">Voltar para salvar o acampamento</button>
+</div>
+
+<!-- MICAH -->
+<div class="passo" id="passo-4">
+    <p>
+        Micah te leva até um esconderijo abandonado.
+        Lá você encontra documentos secretos revelando que alguém traiu a gangue.
+    </p>
+
+    <button class="btn-proximo" data-proximo="9">Ler os documentos</button>
+    <button class="btn-proximo" data-proximo="7">Ir até a estação de trem</button>
+</div>
+
+<!-- DEFESA -->
+<div class="passo" id="passo-5">
+    <p>
+        A batalha no acampamento começa.
+        Arthur luta bravamente enquanto os inimigos avançam.
+        Ele te dá uma escolha importante:
+    </p>
+
+    <button class="btn-proximo" data-proximo="8">Salvar os membros da gangue</button>
+    <button class="btn-proximo" data-proximo="9">Descobrir quem é o traidor</button>
+</div>
+
+<!-- DUTCH -->
+<div class="passo" id="passo-6">
+    <p>
+        Você encontra Dutch escondido em uma velha cabana.
+        Ele parece confuso e desconfiado.
+    </p>
+
+    <button class="btn-proximo" data-proximo="10">Enfrentar Dutch</button>
+    <button class="btn-proximo" data-proximo="7">Recuar e procurar respostas</button>
+</div>
+
+<!-- ESTAÇÃO -->
+<div class="passo" id="passo-7">
+    <p>
+        Na estação de trem, você descobre a verdade:
+        Micah estava trabalhando com os Pinkertons o tempo todo.
+        Ainda existe uma chance de salvar alguns membros da gangue.
+    </p>
+
+    <button class="btn-proximo" data-proximo="8">Voltar para ajudar Arthur</button>
+    <button class="btn-proximo" data-proximo="9">Expor Micah para todos</button>
+</div>
+
+<!-- FINAL BOM -->
+<div class="passo" id="passo-8">
+    <p>
+        <img src="arthur feliz.png" alt="final bom">
+        Você ajuda Arthur e os sobreviventes conseguem escapar.
+        John e sua família encontram um novo começo longe do caos.
+        A gangue chega ao fim, mas alguns conseguem sobreviver.
+        FIM BOM.
+    </p>
+</div>
+
+<!-- FINAL NEUTRO -->
+<div class="passo" id="passo-9">
+    <p>
+        <img src="image.png" alt="final neutro">
+        A verdade sobre o traidor é descoberta, mas tarde demais.
+        A gangue se separa e cada um segue seu próprio caminho.
+        FIM NEUTRO.
+    </p>
+</div>
+
+<!-- FINAL RUIM -->
+<div class="passo" id="passo-10">
+    <p>
+       <img src="fim ruim.png" alt="final ruim">
+        Você enfrenta Dutch sozinho, mas tudo sai do controle.
+        Os Pinkertons encontram o esconderijo e acabam com o restante da gangue.
+        O Velho Oeste chega ao fim.
+        FIM RUIM.
+    </p>
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

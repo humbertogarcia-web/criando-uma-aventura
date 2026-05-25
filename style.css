@@ -1,0 +1,62 @@
+body { 
+   background: linear-gradient(to bottom, #2b1a12, #120b08);
+   color: #f5e6c8;
+   font-family: "Nunito Sans", sans-serif;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   margin: 0;
+}
+
+/* BOTÕES */
+button {  
+   background-color: transparent;
+   color: #d8b46a;
+   font-family: "Nunito Sans", sans-serif;
+   font-size: 16px;
+   border: 1px solid #d8b46a;
+   padding: 12px 22px;
+   margin: 10px;
+   border-radius: 6px;
+   cursor: pointer;
+   transition: 0.3s ease;
+}
+
+/* EFEITO HOVER */
+button:hover {
+   background-color: #d8b46a;
+   color: #1b120d;
+   transform: translateY(-2px);
+}
+
+/* TELAS */
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+/* CONTEÚDO */
+main {
+    text-align: center;
+    max-width: 750px;
+    padding: 20px;
+}
+
+/* IMAGENS */
+img {
+    max-width: 90%;
+    border-radius: 12px;
+    border: 2px solid #5a3b25;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* TEXTO */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
